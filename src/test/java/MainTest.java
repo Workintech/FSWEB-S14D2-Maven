@@ -43,9 +43,9 @@ public class MainTest {
         Field batteryField = lamp.getClass().getDeclaredField("battery");
         Field globalRatingField = lamp.getClass().getDeclaredField("globRating");
 
-        assertEquals(styleField.getModifiers(), 2);
-        assertEquals(batteryField.getModifiers(), 2);
-        assertEquals(globalRatingField.getModifiers(), 2);
+        assertEquals(2, styleField.getModifiers());
+        assertEquals(2, batteryField.getModifiers());
+        assertEquals(2, globalRatingField.getModifiers());
     }
 
     @DisplayName("Lamp sınıf değişkenleri doğru type değerlerine sahip mi ?")
@@ -76,11 +76,11 @@ public class MainTest {
         Field sheetsField = bed.getClass().getDeclaredField("sheets");
         Field quiltsField = bed.getClass().getDeclaredField("quilts");
 
-        assertEquals(styleField.getModifiers(), 2);
-        assertEquals(pillowsField.getModifiers(), 2);
-        assertEquals(heightField.getModifiers(), 2);
-        assertEquals(sheetsField.getModifiers(), 2);
-        assertEquals(quiltsField.getModifiers(), 2);
+        assertEquals(2, styleField.getModifiers());
+        assertEquals(2, pillowsField.getModifiers());
+        assertEquals(2, heightField.getModifiers());
+        assertEquals(2, sheetsField.getModifiers());
+        assertEquals(2, quiltsField.getModifiers());
     }
 
     @DisplayName("Bed sınıf değişkenleri doğru type değerlerine sahip mi ?")
@@ -111,9 +111,9 @@ public class MainTest {
         Field heightField = wardrobe.getClass().getDeclaredField("height");
         Field weightField = wardrobe.getClass().getDeclaredField("weight");
 
-        assertEquals(widthField.getModifiers(), 2);
-        assertEquals(heightField.getModifiers(), 2);
-        assertEquals(weightField.getModifiers(), 2);
+        assertEquals(2, widthField.getModifiers());
+        assertEquals(2, heightField.getModifiers());
+        assertEquals(2, weightField.getModifiers());
     }
 
     @DisplayName("Wardrobe sınıf değişkenleri doğru type değerlerine sahip mi ?")
@@ -142,9 +142,9 @@ public class MainTest {
         Field widthField = carpet.getClass().getDeclaredField("width");
         Field heightField = carpet.getClass().getDeclaredField("height");
 
-        assertEquals(colorField.getModifiers(), 2);
-        assertEquals(widthField.getModifiers(), 2);
-        assertEquals(heightField.getModifiers(), 2);
+        assertEquals(2, colorField.getModifiers());
+        assertEquals(2, widthField.getModifiers());
+        assertEquals(2, heightField.getModifiers());
     }
 
     @DisplayName("Carpet sınıf değişkenleri doğru type değerlerine sahip mi ?")
@@ -172,8 +172,8 @@ public class MainTest {
         Field colorField = ceiling.getClass().getDeclaredField("color");
         Field heightField = ceiling.getClass().getDeclaredField("height");
 
-        assertEquals(colorField.getModifiers(), 2);
-        assertEquals(heightField.getModifiers(), 2);
+        assertEquals(2, colorField.getModifiers());
+        assertEquals(2, heightField.getModifiers());
     }
 
     @DisplayName("Ceiling sınıf değişkenleri doğru type değerlerine sahip mi ?")
@@ -198,7 +198,7 @@ public class MainTest {
     @Test
     public void testWallAccessModifiers() throws NoSuchFieldException {
         Field colorField = wall.getClass().getDeclaredField("direction");
-        assertEquals(colorField.getModifiers(), 2);
+        assertEquals(2, colorField.getModifiers());
     }
 
     @DisplayName("Wall sınıf değişkenleri doğru type değerlerine sahip mi ?")
